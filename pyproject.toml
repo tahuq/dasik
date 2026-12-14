@@ -1,0 +1,4 @@
+[project]
+name = "dasik"
+version = "0.1.0"
+description = "Kid lookup checks for JSON Web Tokens (python, single file, no dependencies)"
